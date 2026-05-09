@@ -1,0 +1,4 @@
+interface:
+  display_name: "LLM Wiki"
+  short_description: "Build and maintain a local Markdown knowledge base from sources"
+  default_prompt: "Use $llm-wiki to ingest this source into my local wiki."

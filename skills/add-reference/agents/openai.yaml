@@ -1,0 +1,4 @@
+interface:
+  display_name: "Add Reference"
+  short_description: "Archive a PDF into a configurable reference library and update the index"
+  default_prompt: "Use $add-reference to add this PDF to my reference library."
